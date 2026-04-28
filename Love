@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How Much I Love You</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff8f8;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+    }
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      border: 1px solid #f5e6e6;
+    }
+    h1 {
+      text-align: center;
+      color: #e83e8c;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    p {
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .signature {
+      margin-top: 24px;
+      font-style: italic;
+      text-align: center;
+      color: #e83e8c;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>To My Love</h1>
+
+    <p>Hey, this page is just for you. I wanted to say it clearly, not in a rush or between a thousand memes, but in a way that you can read and feel whenever you need it.</p>
+
+    <p>I love you a lot — not just when you’re happy and smiling, but also when you’re tired, in pain, or in a bad mood. You mean more to me than I even know how to put into words.</p>
+
+    <p>I love your laugh, your stubbornness, your mood swings, and even your silent moments. I love how you still care about me even when you’re exhausted. I love how you accept me as I am, without trying to change me.</p>
+
+    <p>What I want for us is simple: I want to be the person you trust the most, the one you come to when you’re happy, sad, scared, or just “okay.” I want to grow with you, not just for a phase, but for a long time.</p>
+
+    <p>You’re more loved than you sometimes feel. I love you, today and always.</p>
+
+    <div class="signature">— [Your Name]</div>
+  </div>
+</body>
+</html>
